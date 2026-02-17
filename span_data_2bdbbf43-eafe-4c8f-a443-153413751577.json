@@ -1,0 +1,46 @@
+{
+    "name": "tools.task",
+    "context": {
+        "trace_id": "0x083f98343b870b213d68d272398e8206",
+        "span_id": "0xd0b2e6b4547cc164",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x341f25c897a7a64d",
+    "start_time": "2026-02-17T17:21:59.397092Z",
+    "end_time": "2026-02-17T17:21:59.401405Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "traceloop.workflow.name": "LangGraph",
+        "traceloop.entity.path": "",
+        "traceloop.association.properties.thread_id": "d9c6277c-e250-43ce-9118-1be9b77231e8",
+        "traceloop.association.properties.langgraph_step": 2,
+        "traceloop.association.properties.langgraph_node": "tools",
+        "traceloop.association.properties.langgraph_triggers": [
+            "__pregel_push"
+        ],
+        "traceloop.association.properties.langgraph_path": [
+            "__pregel_push",
+            "0",
+            "False"
+        ],
+        "traceloop.association.properties.langgraph_checkpoint_ns": "tools:6709c80c-1e0f-87f6-69d4-02c1e0848925",
+        "traceloop.span.kind": "task",
+        "traceloop.entity.name": "tools",
+        "traceloop.entity.input": "{\"inputs\": {\"__type\": \"tool_call_with_context\", \"tool_call\": {\"name\": \"calculate\", \"args\": {\"expression\": \"847 * 293 + 156\"}, \"id\": \"call_175938b75010405db10a6200\", \"type\": \"tool_call\"}, \"state\": {\"messages\": [{\"lc\": 1, \"type\": \"constructor\", \"id\": [\"langchain\", \"schema\", \"messages\", \"HumanMessage\"], \"kwargs\": {\"content\": \"What is 847 * 293 + 156? Use the calculate tool.\", \"type\": \"human\", \"id\": \"b904c494-2912-4592-afd6-fff18d7bba59\"}}, {\"lc\": 1, \"type\": \"constructor\", \"id\": [\"langchain\", \"schema\", \"messages\", \"AIMessage\"], \"kwargs\": {\"content\": \"\", \"additional_kwargs\": {\"refusal\": null}, \"response_metadata\": {\"token_usage\": {\"completion_tokens\": 22, \"prompt_tokens\": 95, \"total_tokens\": 117, \"completion_tokens_details\": null, \"prompt_tokens_details\": null}, \"model_provider\": \"openai\", \"model_name\": \"mistralai/Ministral-3-14B-Instruct-2512\", \"system_fingerprint\": null, \"id\": \"chatcmpl-1cb053b045cd4fa89fa8a059fd57f8bc\", \"finish_reason\": \"tool_calls\", \"logprobs\": null}, \"type\": \"ai\", \"id\": \"lc_run--019c6c9f-82f2-78c1-8eff-7d432630d7b9-0\", \"tool_calls\": [{\"name\": \"calculate\", \"args\": {\"expression\": \"847 * 293 + 156\"}, \"id\": \"call_175938b75010405db10a6200\", \"type\": \"tool_call\"}], \"usage_metadata\": {\"input_tokens\": 95, \"output_tokens\": 22, \"total_tokens\": 117, \"input_token_details\": {}, \"output_token_details\": {}}, \"invalid_tool_calls\": []}}], \"remaining_steps\": 9999}}, \"tags\": [\"graph:step:2\"], \"metadata\": {\"thread_id\": \"d9c6277c-e250-43ce-9118-1be9b77231e8\", \"langgraph_step\": 2, \"langgraph_node\": \"tools\", \"langgraph_triggers\": [\"__pregel_push\"], \"langgraph_path\": [\"__pregel_push\", 0, false], \"langgraph_checkpoint_ns\": \"tools:6709c80c-1e0f-87f6-69d4-02c1e0848925\"}, \"kwargs\": {\"name\": \"tools\"}}",
+        "traceloop.entity.output": "{\"outputs\": {\"messages\": [{\"lc\": 1, \"type\": \"constructor\", \"id\": [\"langchain\", \"schema\", \"messages\", \"ToolMessage\"], \"kwargs\": {\"content\": \"248327\", \"type\": \"tool\", \"name\": \"calculate\", \"tool_call_id\": \"call_175938b75010405db10a6200\", \"status\": \"success\"}}]}, \"kwargs\": {\"tags\": [\"graph:step:2\"]}}"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.25.0",
+            "service.name": "langchain_agent_test.py"
+        },
+        "schema_url": ""
+    }
+}

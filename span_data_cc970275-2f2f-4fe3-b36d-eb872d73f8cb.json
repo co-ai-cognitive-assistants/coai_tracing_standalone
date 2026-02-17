@@ -1,0 +1,46 @@
+{
+    "name": "calculate.tool",
+    "context": {
+        "trace_id": "0x083f98343b870b213d68d272398e8206",
+        "span_id": "0xb12f35a7a490f515",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xd0b2e6b4547cc164",
+    "start_time": "2026-02-17T17:21:59.398770Z",
+    "end_time": "2026-02-17T17:21:59.399990Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "traceloop.association.properties.thread_id": "d9c6277c-e250-43ce-9118-1be9b77231e8",
+        "traceloop.association.properties.langgraph_step": 2,
+        "traceloop.association.properties.langgraph_node": "tools",
+        "traceloop.association.properties.langgraph_triggers": [
+            "__pregel_push"
+        ],
+        "traceloop.association.properties.langgraph_path": [
+            "__pregel_push",
+            "0",
+            "False"
+        ],
+        "traceloop.association.properties.langgraph_checkpoint_ns": "tools:6709c80c-1e0f-87f6-69d4-02c1e0848925",
+        "traceloop.workflow.name": "LangGraph",
+        "traceloop.entity.path": "tools",
+        "traceloop.span.kind": "tool",
+        "traceloop.entity.name": "calculate",
+        "traceloop.entity.input": "{\"input_str\": \"{'expression': '847 * 293 + 156'}\", \"tags\": [\"seq:step:1\"], \"metadata\": {\"thread_id\": \"d9c6277c-e250-43ce-9118-1be9b77231e8\", \"langgraph_step\": 2, \"langgraph_node\": \"tools\", \"langgraph_triggers\": [\"__pregel_push\"], \"langgraph_path\": [\"__pregel_push\", 0, false], \"langgraph_checkpoint_ns\": \"tools:6709c80c-1e0f-87f6-69d4-02c1e0848925\", \"checkpoint_ns\": \"tools:6709c80c-1e0f-87f6-69d4-02c1e0848925\"}, \"inputs\": {\"expression\": \"847 * 293 + 156\"}, \"kwargs\": {\"color\": \"green\", \"name\": null, \"tool_call_id\": \"call_175938b75010405db10a6200\"}}",
+        "traceloop.entity.output": "{\"output\": {\"lc\": 1, \"type\": \"constructor\", \"id\": [\"langchain\", \"schema\", \"messages\", \"ToolMessage\"], \"kwargs\": {\"content\": \"248327\", \"type\": \"tool\", \"name\": \"calculate\", \"tool_call_id\": \"call_175938b75010405db10a6200\", \"status\": \"success\"}}, \"kwargs\": {\"tags\": [\"seq:step:1\"], \"color\": \"green\", \"name\": \"calculate\"}}"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.25.0",
+            "service.name": "langchain_agent_test.py"
+        },
+        "schema_url": ""
+    }
+}

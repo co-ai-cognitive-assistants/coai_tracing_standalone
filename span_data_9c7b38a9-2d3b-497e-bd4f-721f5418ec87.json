@@ -1,0 +1,82 @@
+{
+    "name": "MistralChatOpenAI.chat",
+    "context": {
+        "trace_id": "0x60acbd6acfca3e15d2f032110b6ee066",
+        "span_id": "0xfe57fd483dc17786",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.CLIENT",
+    "parent_id": "0xb3d7582bb5f567ac",
+    "start_time": "2026-02-17T17:22:00.049054Z",
+    "end_time": "2026-02-17T17:22:00.461865Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "traceloop.workflow.name": "LangGraph",
+        "traceloop.entity.path": "agent.RunnableSequence",
+        "traceloop.association.properties.thread_id": "d9c6277c-e250-43ce-9118-1be9b77231e8",
+        "traceloop.association.properties.langgraph_step": 8,
+        "traceloop.association.properties.langgraph_node": "agent",
+        "traceloop.association.properties.langgraph_triggers": [
+            "branch:to:agent"
+        ],
+        "traceloop.association.properties.langgraph_path": [
+            "__pregel_pull",
+            "agent"
+        ],
+        "traceloop.association.properties.langgraph_checkpoint_ns": "agent:949820d5-f1ca-2206-f3dc-ee7382df0ea0",
+        "traceloop.association.properties.checkpoint_ns": "agent:949820d5-f1ca-2206-f3dc-ee7382df0ea0",
+        "traceloop.association.properties.ls_provider": "openai",
+        "traceloop.association.properties.ls_model_name": "Ministral-3-14B-Instruct-2512",
+        "traceloop.association.properties.ls_model_type": "chat",
+        "gen_ai.system": "openai",
+        "llm.request.type": "chat",
+        "llm.request.functions.0.name": "calculate",
+        "llm.request.functions.0.description": "Evaluate a mathematical expression and return the result. You must use this tool for any calculation.",
+        "llm.request.functions.0.parameters": "{\"properties\": {\"expression\": {\"type\": \"string\"}}, \"required\": [\"expression\"], \"type\": \"object\"}",
+        "gen_ai.request.model": "Ministral-3-14B-Instruct-2512",
+        "gen_ai.prompt.0.role": "user",
+        "gen_ai.prompt.0.content": "What is 847 * 293 + 156? Use the calculate tool.",
+        "gen_ai.prompt.1.role": "assistant",
+        "gen_ai.prompt.1.tool_calls.0.id": "call_175938b75010405db10a6200",
+        "gen_ai.prompt.1.tool_calls.0.name": "calculate",
+        "gen_ai.prompt.1.tool_calls.0.arguments": "{\"expression\": \"847 * 293 + 156\"}",
+        "gen_ai.prompt.1.content": "",
+        "gen_ai.prompt.2.role": "tool",
+        "gen_ai.prompt.2.content": "248327",
+        "gen_ai.prompt.2.tool_call_id": "call_175938b75010405db10a6200",
+        "gen_ai.prompt.3.role": "assistant",
+        "gen_ai.prompt.3.content": "The result of \\( 847 \\times 293 + 156 \\) is **248,327**.",
+        "gen_ai.prompt.4.role": "user",
+        "gen_ai.prompt.4.content": "Now divide that result by 7. Use the calculate tool.",
+        "gen_ai.prompt.5.role": "assistant",
+        "gen_ai.prompt.5.tool_calls.0.id": "call_656f2b5ad26c41ccb22101a5",
+        "gen_ai.prompt.5.tool_calls.0.name": "calculate",
+        "gen_ai.prompt.5.tool_calls.0.arguments": "{\"expression\": \"248327 / 7\"}",
+        "gen_ai.prompt.5.content": "",
+        "gen_ai.prompt.6.role": "tool",
+        "gen_ai.prompt.6.content": "35475.28571428572",
+        "gen_ai.prompt.6.tool_call_id": "call_656f2b5ad26c41ccb22101a5",
+        "gen_ai.response.model": "mistralai/Ministral-3-14B-Instruct-2512",
+        "gen_ai.response.id": "chatcmpl-5c161abca91643999c3099499adedb80",
+        "gen_ai.usage.input_tokens": 209,
+        "gen_ai.usage.output_tokens": 37,
+        "llm.usage.total_tokens": 246,
+        "gen_ai.usage.cache_read_input_tokens": 0,
+        "gen_ai.completion.0.role": "assistant",
+        "gen_ai.completion.0.content": "The result of \\( 248,327 \\) divided by \\( 7 \\) is approximately **35,475.2857**.",
+        "gen_ai.completion.0.finish_reason": "stop"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.25.0",
+            "service.name": "langchain_agent_test.py"
+        },
+        "schema_url": ""
+    }
+}

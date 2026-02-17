@@ -1,0 +1,46 @@
+{
+    "name": "RunnableSequence.task",
+    "context": {
+        "trace_id": "0x083f98343b870b213d68d272398e8206",
+        "span_id": "0x2263180d589ff20e",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xee8a8fc5e3d4b4dc",
+    "start_time": "2026-02-17T17:21:59.025979Z",
+    "end_time": "2026-02-17T17:21:59.394433Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "traceloop.workflow.name": "LangGraph",
+        "traceloop.entity.path": "agent",
+        "traceloop.association.properties.thread_id": "d9c6277c-e250-43ce-9118-1be9b77231e8",
+        "traceloop.association.properties.langgraph_step": 1,
+        "traceloop.association.properties.langgraph_node": "agent",
+        "traceloop.association.properties.langgraph_triggers": [
+            "branch:to:agent"
+        ],
+        "traceloop.association.properties.langgraph_path": [
+            "__pregel_pull",
+            "agent"
+        ],
+        "traceloop.association.properties.langgraph_checkpoint_ns": "agent:cc02bce9-503b-8762-f3fe-114a1a9d667c",
+        "traceloop.association.properties.checkpoint_ns": "agent:cc02bce9-503b-8762-f3fe-114a1a9d667c",
+        "traceloop.span.kind": "task",
+        "traceloop.entity.name": "RunnableSequence",
+        "traceloop.entity.input": "{\"inputs\": {\"messages\": [{\"lc\": 1, \"type\": \"constructor\", \"id\": [\"langchain\", \"schema\", \"messages\", \"HumanMessage\"], \"kwargs\": {\"content\": \"What is 847 * 293 + 156? Use the calculate tool.\", \"type\": \"human\", \"id\": \"b904c494-2912-4592-afd6-fff18d7bba59\"}}], \"remaining_steps\": 9999}, \"tags\": [\"seq:step:1\"], \"metadata\": {\"thread_id\": \"d9c6277c-e250-43ce-9118-1be9b77231e8\", \"langgraph_step\": 1, \"langgraph_node\": \"agent\", \"langgraph_triggers\": [\"branch:to:agent\"], \"langgraph_path\": [\"__pregel_pull\", \"agent\"], \"langgraph_checkpoint_ns\": \"agent:cc02bce9-503b-8762-f3fe-114a1a9d667c\", \"checkpoint_ns\": \"agent:cc02bce9-503b-8762-f3fe-114a1a9d667c\"}, \"kwargs\": {\"name\": \"RunnableSequence\"}}",
+        "traceloop.entity.output": "{\"outputs\": {\"lc\": 1, \"type\": \"constructor\", \"id\": [\"langchain\", \"schema\", \"messages\", \"AIMessage\"], \"kwargs\": {\"content\": \"\", \"additional_kwargs\": {\"refusal\": null}, \"response_metadata\": {\"token_usage\": {\"completion_tokens\": 22, \"prompt_tokens\": 95, \"total_tokens\": 117, \"completion_tokens_details\": null, \"prompt_tokens_details\": null}, \"model_provider\": \"openai\", \"model_name\": \"mistralai/Ministral-3-14B-Instruct-2512\", \"system_fingerprint\": null, \"id\": \"chatcmpl-1cb053b045cd4fa89fa8a059fd57f8bc\", \"finish_reason\": \"tool_calls\", \"logprobs\": null}, \"type\": \"ai\", \"id\": \"lc_run--019c6c9f-82f2-78c1-8eff-7d432630d7b9-0\", \"tool_calls\": [{\"name\": \"calculate\", \"args\": {\"expression\": \"847 * 293 + 156\"}, \"id\": \"call_175938b75010405db10a6200\", \"type\": \"tool_call\"}], \"usage_metadata\": {\"input_tokens\": 95, \"output_tokens\": 22, \"total_tokens\": 117, \"input_token_details\": {}, \"output_token_details\": {}}, \"invalid_tool_calls\": []}}, \"kwargs\": {\"tags\": [\"seq:step:1\"]}}"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.25.0",
+            "service.name": "langchain_agent_test.py"
+        },
+        "schema_url": ""
+    }
+}
